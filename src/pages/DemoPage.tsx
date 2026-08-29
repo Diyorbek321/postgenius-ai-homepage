@@ -1,4 +1,5 @@
 import Navbar from "@/components/Navbar";
+import SceneBackground from "@/components/SceneBackground";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Sparkles, Calendar, Image as ImageIcon, Hash, Send } from "lucide-react";
@@ -9,7 +10,8 @@ const DemoPage = () => {
   const [generatedCaption] = useState("Transform your social media strategy with AI! 🚀 PostGenius makes content creation effortless. #SocialMediaAutomation #AIMarketing #ContentCreation");
 
   return (
-    <main className="min-h-screen bg-background">
+    <main className="min-h-screen relative">
+      <SceneBackground />
       <Navbar />
       
       {/* Hero Section */}
