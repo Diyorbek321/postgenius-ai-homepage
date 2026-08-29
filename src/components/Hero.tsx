@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Sparkles, Play } from "lucide-react";
-import heroImage from "@/assets/hero-ai-robot.jpg";
+import HeroScene from "@/components/HeroScene";
 
 const Hero = () => {
   return (
