@@ -1,4 +1,5 @@
 import Navbar from "@/components/Navbar";
+import SceneBackground from "@/components/SceneBackground";
 import { Card } from "@/components/ui/card";
 import { Sparkles, Calendar, BarChart3, Image, Hash, Zap, Globe, Shield, Target } from "lucide-react";
 
@@ -106,7 +107,8 @@ const features = [
 
 const FeaturesPage = () => {
   return (
-    <main className="min-h-screen bg-background">
+    <main className="min-h-screen relative">
+      <SceneBackground />
       <Navbar />
       
       {/* Hero Section */}

@@ -1,4 +1,5 @@
 import Navbar from "@/components/Navbar";
+import SceneBackground from "@/components/SceneBackground";
 import { Card } from "@/components/ui/card";
 import { Star } from "lucide-react";
 
@@ -122,7 +123,8 @@ const stats = [
 
 const ReviewsPage = () => {
   return (
-    <main className="min-h-screen bg-background">
+    <main className="min-h-screen relative">
+      <SceneBackground />
       <Navbar />
       
       {/* Hero Section */}
