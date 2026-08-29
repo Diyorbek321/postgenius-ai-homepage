@@ -60,14 +60,9 @@ const Hero = () => {
             </div>
           </div>
           
-          {/* Hero Image */}
+          {/* 3D Hero Scene */}
           <div className="relative animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            <div className="absolute inset-0 bg-gradient-glow" />
-            <img 
-              src={heroImage} 
-              alt="AI Robot generating social media posts"
-              className="relative rounded-2xl shadow-glow animate-float w-full"
-            />
+            <HeroScene />
           </div>
         </div>
       </div>
